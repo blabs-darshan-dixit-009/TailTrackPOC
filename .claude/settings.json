@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(mv tailtrack/* .)",
+      "Bash(mv tailtrack/.* .)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(pkill -f \"vite --port 5173\")",
+      "Bash(npm login *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(npm list *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('main:', d.get\\('main'\\)\\); print\\('module:', d.get\\('module'\\)\\); print\\('exports:', list\\(d.get\\('exports',{}\\).keys\\(\\)\\)[:10]\\)\")",
+      "Bash(awk '/^type EventTooltipConfig/,/^}/' \"/Users/darshandixit/Documents/POC/TailTrack POC/node_modules/@bryntum/gantt/gantt.d.ts\")"
+    ]
+  }
+}
